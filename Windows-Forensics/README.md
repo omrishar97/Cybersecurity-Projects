@@ -24,7 +24,7 @@ A Bash-based Windows memory and file forensics tool developed as part of my cybe
 Run the script with root privileges:
 
 ```bash
-sudo bash windows_forensics.sh
+sudo bash windows forensics project.sh
 ```
 
 **Disclaimer:** This project is intended for educational purposes and authorized forensic investigations only.
