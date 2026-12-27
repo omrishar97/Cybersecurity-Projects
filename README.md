@@ -41,4 +41,4 @@ All projects are intended for educational purposes and authorized security testi
 
 ---
 
-**Author:** Cybersecurity Student – John Bryce
+
